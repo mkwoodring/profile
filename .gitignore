@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!example.env
+*.pem
+*.key
+
+# Dependencies and build output
+node_modules/
+dist/
+.tmp/
+
+# Test output
+test-results/
+playwright-report/
+coverage/
+
+# Machine-local agent settings
+.claude/settings.local.json
+.claude/.cc-writes/
+
+# OS and editors
+.DS_Store
+*.swp
+*~

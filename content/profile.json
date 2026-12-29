@@ -1,0 +1,142 @@
+{
+  "name": "Matthew Woodring",
+  "headline": "Software Engineer, Lead",
+  "organization": "Booz Allen",
+  "tagline": "Full-stack engineering and agentic AI, delivered as scalable, redundant applications.",
+  "summary": [
+    "I'm a Software Engineer, Lead at Booz Allen. I work in full-stack engineering, agentic AI, and AI-assisted engineering, with open-source tooling such as Hermes Agent.",
+    "I came up through DevOps and cloud infrastructure, and Kubernetes is still my favorite part of the stack. I like systems that deploy the same way every time, scale without drama, and are built to be operated by people."
+  ],
+  "experience": [
+    {
+      "title": "Software Engineer, Lead",
+      "employer": "Booz Allen",
+      "current": true,
+      "tools": [
+        "Hermes Agent",
+        "AI code assistants"
+      ]
+    },
+    {
+      "title": "DevOps Engineer & System Administrator",
+      "employer": "B/CORE",
+      "current": false,
+      "tools": [
+        "AWS",
+        "Amazon EC2",
+        "Amazon EKS",
+        "Terraform",
+        "Kubernetes",
+        "Docker",
+        "GitHub Actions",
+        "GitLab CI",
+        "vLLM",
+        "LiteLLM",
+        "pgvector"
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "employer": "B/CORE",
+      "current": false,
+      "tools": [
+        ".NET",
+        "React",
+        "Microsoft SQL Server",
+        "Google Cloud",
+        "Tableau",
+        "Snowflake"
+      ]
+    },
+    {
+      "title": "Software Engineering Intern",
+      "employer": "B/CORE",
+      "current": false,
+      "tools": [
+        "Angular Material",
+        "FastAPI",
+        "MySQL",
+        "AWS",
+        "GitHub Actions"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Orchestration & cloud",
+      "items": [
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "Amazon EKS",
+        "Terraform",
+        "Google Cloud",
+        "Linux",
+        "Tailscale"
+      ]
+    },
+    {
+      "group": "AI & agents",
+      "items": [
+        "Agentic AI",
+        "Embeddings",
+        "RAG",
+        "AI code assistants",
+        "Hermes Agent",
+        "T3 Code",
+        "Hugging Face",
+        "Ollama",
+        "LiteLLM",
+        "vLLM",
+        "pgvector"
+      ]
+    },
+    {
+      "group": "Languages & frameworks",
+      "items": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "HTML",
+        "FastAPI",
+        "React",
+        "Angular",
+        ".NET"
+      ]
+    },
+    {
+      "group": "Data & delivery",
+      "items": [
+        "OpenSearch",
+        "SQL Server",
+        "MySQL",
+        "Snowflake",
+        "Tableau",
+        "CI/CD",
+        "GitHub Actions",
+        "GitLab CI",
+        "Git",
+        "Jira"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Computer Science, Minor in Mathematics",
+      "school": "Virginia Tech",
+      "gpa": "3.5"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "status": "expired"
+    }
+  ],
+  "contact": [],
+  "principles": [
+    "Deploy the same way every time",
+    "Scale without drama",
+    "Built to be operated by people"
+  ]
+}
