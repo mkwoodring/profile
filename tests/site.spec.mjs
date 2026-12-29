@@ -156,6 +156,7 @@ test.describe('motion', () => {
     const running = await page.evaluate(() =>
       document.getAnimations().filter((a) => a.playState === 'running' && !(a.effect?.target?.classList?.contains('dot'))).length);
     expect(running).toBe(0);
+    await expect(page.locator('.stages a').first()).toHaveCSS('transition-duration', '0s');
   });
 
   test('content is readable without JavaScript', async ({ browser }) => {
